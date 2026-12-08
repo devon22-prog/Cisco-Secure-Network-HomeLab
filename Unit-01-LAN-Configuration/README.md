@@ -66,9 +66,5 @@ The switch uses its MAC address table to forward ethernet frames toward theeir i
 Successfully configured a four-endpoint LAN and
 validated connectivity from PC-01 to the other
 three endpoints.
-
-Investigated and resolved an IPv4 addressing
-misconfiguration while developing practical
-knowledge of Layer 2 switching and Layer 3
 addressing.
 
