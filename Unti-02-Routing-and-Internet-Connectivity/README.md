@@ -15,9 +15,8 @@ Establish a communication between two seperate IP networks using a Cisco router
 ---
 
 ## Evidence 1 - Router Config to LAN and External Server
-In this image I provide the connected LAN and external server showing that they are both communicating with the router
 ![RouterConfig](ROUTERCONFIG.png)
-
+Proves connectivity between the router and 4 endpoints providing a default gateway for the endpoints to the server
 ---
 
 ---
