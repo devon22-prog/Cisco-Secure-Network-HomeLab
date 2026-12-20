@@ -11,3 +11,6 @@ three endpoints.
 
 ## [Unit-02-Routing-and-Internet-Connectivity](Unti-02-Routing-and-Internet-Connectivity)
 Successfully established communication between my four endpoints on the LAN to an external server through the use of a Router
+
+## [Unit-03-Firewall-Configuration](Unit-03-Firewall-Configuration)
+Successfully implemented a firewall into my existing network to establish security boundaries between trusted and untrusted networks.
