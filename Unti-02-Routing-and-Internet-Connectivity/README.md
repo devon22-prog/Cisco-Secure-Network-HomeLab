@@ -1,4 +1,4 @@
-# Unit 01 - Basic LAN Configuration
+# Unit 02 - Routing and Internet Connectivity 
 
 ## Objective
 Build a basic LAN network using using a switch and four connected endpoints capable
