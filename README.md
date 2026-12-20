@@ -9,4 +9,5 @@ Successfully configured a four-endpoint LAN and
 validated connectivity from PC-01 to the other
 three endpoints.
 
-
+## [Unit-02-Routing-and-Internet-Connectivity](Unit-02-Routing-and-Internet-Connectivity)
+Successfully established communication between my four endpoints on the LAN to an external server through the use of a Router
