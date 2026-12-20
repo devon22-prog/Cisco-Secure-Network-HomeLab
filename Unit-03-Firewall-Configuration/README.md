@@ -27,8 +27,10 @@ Securing the established network connectivity
 | PC-02 | 192.168.10.11 | 192.168.10.1 |
 | PC-03 | 192.168.10.12 | 192.168.10.1 |
 | PC-04 | 192.168.10.13 | 192.168.10.1 |
-| Router G0/0 | 192.168.10.1 | N/A |
+| Router G0/0 | 10.0.0.1 | N/A |
 | Router G0/1 | 203.0.113.1 | N/A |
+| Router G0/2 | 203.0.113.1 | N/A |
+
 | EXT-SERVER-01 | 203.0.113.10 | 203.0.113.1 |
 
 All devices were configured using static IPv4 addressing.
