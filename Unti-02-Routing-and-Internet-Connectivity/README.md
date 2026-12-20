@@ -5,10 +5,10 @@ Establish a communication between two seperate IP networks using a Cisco router
 ---
 
 ## Tools and Equipment
-- Cisco Packet Tracer
-- Cisco 2960 Switch
-- Four PC-PT endpoints
--
+- Cisco Server PT 
+- Cisco Router 1911
+- Straight Through Copper Wire
+- Copper Cross Over Wire
 
 ## Network Configuration
 
@@ -27,13 +27,16 @@ Shows that PC-01 can communicate with the routers exit path and an external conn
 ---
 
 ## Evidence 3 - Packet Generation 
-
+![Generate](screenshots/GEN.png)
+Simulated packet generation being sent from pc-01 to the external server.
 ---
 ## Technical explenation
-Choosing an IP address outside the hosts 192.168.10.0/24 domain was vital to proving extranetwork communication. By choosing the IP address 203.0.113.10 for the server I was able to communicate between separate networks.
+The packets are created on one of the local endpoints and sent to the routers default gateway. After the router receives the packet it checks its matching route and sends it to the external server. Proving that external communication between subnets is possible for my devices.
 
 ## Skills Developed
-
+Packet forwarding
+Server setup
+Ip Routing
 
 ---
 
