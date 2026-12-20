@@ -21,7 +21,7 @@ Proves connectivity between the router and 4 endpoints providing a default gatew
 
 ---
 ## Technical explenation
-
+Choosing an IP address outside the hosts 192.168.10.0/24 domain was vital to proving extranetwork communication. By choosing the IP address 203.0.113.10 for the server I was able to communicate between separate networks.
 
 ## Skills Developed
 
