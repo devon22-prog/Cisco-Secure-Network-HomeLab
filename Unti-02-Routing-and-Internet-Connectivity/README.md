@@ -23,11 +23,13 @@ Proves connectivity between the router and 4 endpoints providing a default gatew
 ## Evidence 2 - Rachability
 ![Reachability](screenshots/REACH.png)
 ![Reachbackability](screenshots/REACHBACK.png)
+
 Shows that PC-01 can communicate with the routers exit path and an external connection and that the vice-versa is also possible
 ---
 
 ## Evidence 3 - Packet Generation 
 ![Generate](screenshots/GEN.png)
+
 Simulated packet generation being sent from pc-01 to the external server.
 ---
 ## Technical explenation
