@@ -14,7 +14,7 @@ Establish a communication between two seperate IP networks using a Cisco router
 
 ---
 
-## Evidence 1 - Router Config to LAN and External Server
+## Evidence 1 - Router Config
 ![RouterConfig](ROUTERCONFIG.png)
 Proves connectivity between the router and 4 endpoints providing a default gateway for the endpoints to the server
 ---
