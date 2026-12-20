@@ -21,7 +21,7 @@ Proves connectivity between the router and 4 endpoints providing a default gatew
 ---
 
 ## Evidence 2 - Rachability
-![Reachability](REACH.png)
+![Reachability](screenshots/REACH.png)
 
 Shows that PC-01 can communicate with the routers exit path and an external connection
 ---
