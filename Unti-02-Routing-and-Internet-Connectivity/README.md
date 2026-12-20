@@ -1,16 +1,14 @@
 # Unit 02 - Routing and Internet Connectivity 
 
 ## Objective
-Build a basic LAN network using using a switch and four connected endpoints capable
-of communicating with one another.
-
+Establish a communication between two seperate IP networks using a Cisco router
 ---
 
 ## Tools and Equipment
 - Cisco Packet Tracer
 - Cisco 2960 Switch
 - Four PC-PT endpoints
-- Copper straight-through Ethernet cables
+-
 
 ## Network Configuration
 
