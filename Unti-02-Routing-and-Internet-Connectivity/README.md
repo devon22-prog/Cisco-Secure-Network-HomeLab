@@ -22,8 +22,8 @@ Proves connectivity between the router and 4 endpoints providing a default gatew
 
 ## Evidence 2 - Rachability
 ![Reachability](screenshots/REACH.png)
-
-Shows that PC-01 can communicate with the routers exit path and an external connection
+![Reachbackability](screenshots/REACHBACK.png)
+Shows that PC-01 can communicate with the routers exit path and an external connection and that the vice-versa is also possible
 ---
 ## Technical explenation
 Choosing an IP address outside the hosts 192.168.10.0/24 domain was vital to proving extranetwork communication. By choosing the IP address 203.0.113.10 for the server I was able to communicate between separate networks.
